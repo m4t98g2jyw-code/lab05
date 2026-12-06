@@ -9,3 +9,8 @@ a.out
 
 # Настройки IDE (если вдруг)
 .vscode/
+
+# Mac OS debug files and executables
+.DS_Store
+*.dSYM/
+*.dSYM
